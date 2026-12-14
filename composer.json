@@ -1,0 +1,58 @@
+{
+    "name": "amenalseady11/laravel-arabic-search",
+    "description": "Arabic-aware search for Eloquent: finds \"احمد\" when the record says \"أحمد\", ignores diacritics, tatweel and ta marbuta/ha differences, and reads Arabic-Indic digits.",
+    "keywords": [
+        "laravel",
+        "search",
+        "arabic",
+        "eloquent",
+        "normalization",
+        "full-text",
+        "diacritics"
+    ],
+    "homepage": "https://github.com/amenalseady11/laravel-arabic-search",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ameen Naji",
+            "homepage": "https://github.com/amenalseady11",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ameen\\ArabicSearch\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ameen\\ArabicSearch\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Ameen\\ArabicSearch\\ArabicSearchServiceProvider"
+            ],
+            "aliases": {
+                "ArabicSearch": "Ameen\\ArabicSearch\\Facades\\ArabicSearch"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
